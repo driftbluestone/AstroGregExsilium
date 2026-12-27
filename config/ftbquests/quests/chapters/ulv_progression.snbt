@@ -1001,7 +1001,7 @@
 			rewards: [{
 				count: 4
 				id: "15570983242D0DEB"
-				item: "gtceu:bismuth_bronze_ingot"
+				item: "gtceu:bronze_ingot"
 				type: "item"
 			}]
 			tasks: [
