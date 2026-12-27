@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "circle"
 	filename: "ulv_progression"
 	group: "5FF48795CF240136"
 	icon: "astrogreg:asteroid_stone"
@@ -20,11 +20,11 @@
 			size: 2.0d
 			tasks: [{
 				id: "023D7E0476E7A2E4"
-				title: "{questbook.astrogreg.ulv.progression.introduction.title}"
+				title: "Welcome to the Kuiper Belt"
 				type: "checkmark"
 			}]
 			title: "{questbook.ulv_progression.30F93D76EC0A9D53.title}"
-			x: -8.0d
+			x: -9.5d
 			y: 0.0d
 		}
 		{
@@ -76,7 +76,7 @@
 				}
 			]
 			title: "{questbook.ulv_progression.375620C5E4626304.title}"
-			x: -6.0d
+			x: -7.5d
 			y: 0.0d
 		}
 		{
@@ -127,8 +127,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.5A045AE730CA21A0.title}"
-			x: -4.5d
-			y: 1.5d
+			x: -1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["375620C5E4626304"]
@@ -197,8 +197,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.0EE055552DF32FEA.title}"
-			x: -4.5d
-			y: -1.5d
+			x: -6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0EE055552DF32FEA"]
@@ -336,8 +336,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.291EDBF8507F9C2E.title}"
-			x: -1.5d
-			y: -1.5d
+			x: -3.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3801795BDCBBC0C1"]
@@ -486,6 +486,7 @@
 				""
 				"{questbook.ulv_progression.69CDC6F8C4CE918A.description.2}"
 			]
+			hide_dependency_lines: true
 			icon: "gtceu:bronze_ingot"
 			id: "69CDC6F8C4CE918A"
 			rewards: [{
@@ -536,8 +537,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.69CDC6F8C4CE918A.title}"
-			x: -1.5d
-			y: 0.0d
+			x: 1.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["680241A618D339E4"]
@@ -581,8 +582,8 @@
 					type: "item"
 				}
 			]
-			x: -4.5d
-			y: 6.0d
+			x: 3.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["0E0295B44CCE5347"]
@@ -593,8 +594,8 @@
 				item: "gtceu:brick_wooden_form"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 3.0d
+			x: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["68D9362622B93CD3"]
@@ -623,8 +624,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.680241A618D339E4.title}"
-			x: -4.5d
-			y: 4.5d
+			x: 1.5d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -636,6 +637,7 @@
 			hide_dependency_lines: false
 			icon: "minecraft:clay_ball"
 			id: "0E0295B44CCE5347"
+			min_required_dependencies: 1
 			rewards: [{
 				id: "5F25330CE6EF2C60"
 				item: "astrogreg:astrocredit"
@@ -654,22 +656,19 @@
 				{
 					count: 4L
 					id: "424BE71F73EF8C49"
-					item: {
-						Count: 4
-						id: "minecraft:clay"
-					}
+					item: "minecraft:clay"
+					optional_task: true
 					type: "item"
 				}
 			]
 			title: "{questbook.ulv_progression.0E0295B44CCE5347.title}"
-			x: -4.5d
-			y: 3.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["375620C5E4626304"]
 			hide_dependent_lines: true
 			id: "6A4650985CB237BB"
-			optional: true
 			rewards: [{
 				id: "53B8B83FBCE637E7"
 				type: "xp"
@@ -698,8 +697,8 @@
 				item: "gtceu:creosote_bucket"
 				type: "item"
 			}]
-			x: -4.5d
-			y: -3.0d
+			x: -6.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["68D9362622B93CD3"]
@@ -729,8 +728,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.02F3CF3302D45288.title}"
-			x: -3.0d
-			y: 1.5d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -740,7 +739,8 @@
 			description: ["{questbook.ulv_progression.5F9EE4125DBCCEC1.description.0}"]
 			icon: "gtceu:bronze_brick_casing"
 			id: "5F9EE4125DBCCEC1"
-			shape: "rsquare"
+			shape: "circle"
+			size: 1.0d
 			tasks: [
 				{
 					count: 3L
@@ -769,7 +769,7 @@
 				}
 			]
 			title: "{questbook.ulv_progression.5F9EE4125DBCCEC1.title}"
-			x: -1.5d
+			x: 3.0d
 			y: 1.5d
 		}
 		{
@@ -810,7 +810,7 @@
 				}
 			]
 			title: "{questbook.ulv_progression.6F8DF0A25B08D65A.title}"
-			x: -3.0d
+			x: -4.5d
 			y: -3.0d
 		}
 		{
@@ -831,7 +831,7 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.5E9AC8D50F0F2EE9.title}"
-			x: -4.5d
+			x: -6.0d
 			y: -4.5d
 		}
 		{
@@ -861,8 +861,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: -4.5d
+			x: -6.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["291EDBF8507F9C2E"]
@@ -873,14 +873,15 @@
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
-			shape: "rsquare"
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [{
 				id: "2625667BACFDEF10"
 				item: "create:andesite_casing"
 				type: "item"
 			}]
-			x: 0.0d
-			y: -3.0d
+			x: -3.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["41F6EC83EAD84AFC"]
@@ -899,7 +900,7 @@
 			}]
 			title: "{questbook.ulv_progression.6FC9253D370980CA.title}"
 			x: -1.5d
-			y: -3.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["41F6EC83EAD84AFC"]
@@ -940,8 +941,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.647E1FC1461E343D.title}"
-			x: 0.0d
-			y: -4.5d
+			x: -3.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["647E1FC1461E343D"]
@@ -989,8 +990,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.47B914BACA163374.title}"
-			x: 1.5d
-			y: -6.0d
+			x: -1.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["647E1FC1461E343D"]
@@ -1029,8 +1030,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.53CB955B1F285B7C.title}"
-			x: 0.0d
-			y: -6.0d
+			x: -3.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["41F6EC83EAD84AFC"]
@@ -1056,8 +1057,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.3994812B066AEFA9.title}"
-			x: 0.0d
-			y: -1.5d
+			x: -4.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["3994812B066AEFA9"]
@@ -1090,8 +1091,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.5A0EA04B1D4247AC.title}"
-			x: 1.5d
-			y: -1.5d
+			x: -4.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["41F6EC83EAD84AFC"]
@@ -1108,7 +1109,7 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.6718CC322B30836B.title}"
-			x: -1.5d
+			x: -4.5d
 			y: -4.5d
 		}
 		{
@@ -1175,16 +1176,12 @@
 				}
 			]
 			title: "{questbook.ulv_progression.2AD9D9CDE67938BC.title}"
-			x: -1.5d
-			y: 3.0d
+			x: 4.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5F9EE4125DBCCEC1"]
-			description: [
-				"{questbook.ulv_progression.2E9D558253E8F439.description.0}"
-				""
-				"{questbook.ulv_progression.2E9D558253E8F439.description.2}"
-			]
+			description: ["{questbook.ulv_progression.2E9D558253E8F439.description.0}"]
 			icon: "gtceu:lp_steam_solid_boiler"
 			id: "2E9D558253E8F439"
 			rewards: [
@@ -1200,6 +1197,9 @@
 					type: "item"
 				}
 			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{questbook.ulv_progression.2E9D558253E8F439.subtitle}"
 			tasks: [
 				{
 					id: "3CA99D7EFF6E202C"
@@ -1215,8 +1215,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.2E9D558253E8F439.title}"
-			x: 0.0d
-			y: 1.5d
+			x: 3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["2E9D558253E8F439"]
@@ -1233,8 +1233,8 @@
 				item: "gtceu:lp_steam_macerator"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.0d
+			x: 1.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["2AD9D9CDE67938BC"]
@@ -1263,13 +1263,12 @@
 					type: "item"
 				}
 			]
-			x: -1.5d
-			y: 4.5d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0D396E5CE5A509F1"]
 			description: ["{questbook.ulv_progression.17E3E741378ACC30.description.0}"]
-			hide_dependent_lines: true
 			id: "17E3E741378ACC30"
 			rewards: [{
 				count: 4
@@ -1288,8 +1287,8 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.17E3E741378ACC30.title}"
-			x: 0.0d
-			y: 4.5d
+			x: 7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0D396E5CE5A509F1"]
@@ -1308,8 +1307,8 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.020BF04A88CBFF61.title}"
-			x: -1.5d
-			y: 6.0d
+			x: 6.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["2E9D558253E8F439"]
@@ -1330,8 +1329,8 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.4E87639F2DF39DBB.title}"
-			x: 0.0d
-			y: 0.0d
+			x: 4.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["2E9D558253E8F439"]
@@ -1348,7 +1347,7 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.14C32AA5688D7525.title}"
-			x: 1.5d
+			x: 4.5d
 			y: 1.5d
 		}
 		{
@@ -1365,8 +1364,8 @@
 				item: "gtceu:lp_steam_extractor"
 				type: "item"
 			}]
-			x: 1.5d
-			y: 0.0d
+			x: 3.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["2E9D558253E8F439"]
@@ -1383,8 +1382,8 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.025D95F4B7B338DB.title}"
-			x: 1.5d
-			y: 4.5d
+			x: 0.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["2E9D558253E8F439"]
@@ -1401,8 +1400,8 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.24FCB49C03255189.title}"
-			x: 1.5d
-			y: 3.0d
+			x: 4.5d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -1458,8 +1457,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 3.0d
+			x: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["025D95F4B7B338DB"]
@@ -1512,8 +1511,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 6.0d
+			x: -1.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["025D95F4B7B338DB"]
@@ -1557,7 +1556,7 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
+			x: 0.0d
 			y: 4.5d
 		}
 		{
@@ -1611,8 +1610,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 6.0d
+			x: -1.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["025D95F4B7B338DB"]
@@ -1670,8 +1669,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 6.0d
+			x: -1.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["2AD9D9CDE67938BC"]
@@ -1700,8 +1699,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 4.5d
+			x: 4.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["35BDEEFB26C3C68B"]
@@ -1719,8 +1718,8 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.2017EA862F2EF935.title}"
-			x: 7.5d
-			y: 4.5d
+			x: 4.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["18245763D6969D1B"]
@@ -1756,7 +1755,7 @@
 			]
 			title: "{questbook.ulv_progression.35BDEEFB26C3C68B.title}"
 			x: 6.0d
-			y: 4.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["41F6EC83EAD84AFC"]
@@ -1772,8 +1771,8 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.28DA90F2E77A8FFD.title}"
-			x: 1.5d
-			y: -3.0d
+			x: -1.5d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -1785,6 +1784,7 @@
 			hide_dependency_lines: true
 			icon: "gtceu:glass_dust"
 			id: "0A7E6315FF30BE78"
+			min_required_dependencies: 1
 			rewards: [{
 				id: "792A031C36433AC0"
 				type: "xp"
@@ -1819,7 +1819,7 @@
 				}
 			]
 			title: "{questbook.ulv_progression.0A7E6315FF30BE78.title}"
-			x: 4.5d
+			x: 7.5d
 			y: 3.0d
 		}
 		{
@@ -1842,8 +1842,8 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.049E9A024F9622D2.title}"
-			x: 4.5d
-			y: 1.5d
+			x: 9.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -1901,8 +1901,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -3.0d
+			x: 0.0d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -1991,8 +1991,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -1.5d
+			x: 0.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -2080,31 +2080,42 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -4.5d
+			x: 0.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["2AD213446E12D23A"]
 			description: ["{questbook.ulv_progression.06E9DF175E185001.description.0}"]
+			icon: "gtceu:light_concrete"
 			id: "06E9DF175E185001"
 			rewards: [{
-				count: 64
-				id: "47E24EB360A4F85E"
-				item: "gtceu:light_concrete"
-				type: "item"
+				exclude_from_claim_all: true
+				id: "2CA841D26D81D1DF"
+				table_id: 8741354792290816775L
+				type: "choice"
 			}]
-			tasks: [{
-				count: 64L
-				id: "691D6EE51A3DB84E"
-				item: {
-					Count: 64
-					id: "gtceu:light_concrete"
+			tasks: [
+				{
+					count: 64L
+					id: "691D6EE51A3DB84E"
+					item: "gtceu:light_concrete"
+					optional_task: true
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 64L
+					id: "2F8A333684C0B2E3"
+					item: {
+						Count: 64
+						id: "gtceu:dark_concrete"
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
 			title: "{questbook.ulv_progression.06E9DF175E185001.title}"
-			x: 4.5d
-			y: -1.5d
+			x: 1.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["47B914BACA163374"]
@@ -2115,8 +2126,8 @@
 				item: "create:precision_mechanism"
 				type: "item"
 			}]
-			x: 1.5d
-			y: -4.5d
+			x: 0.0d
+			y: -7.5d
 		}
 		{
 			dependencies: [
@@ -2134,14 +2145,16 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.0573C962F30447FA.title}"
-			x: 4.5d
-			y: 0.0d
+			x: 9.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"14C32AA5688D7525"
 				"17E3E741378ACC30"
+				"0A7E6315FF30BE78"
 			]
+			description: ["{questbook.ulv_progression.45B779972670AD4D.description.0}"]
 			id: "45B779972670AD4D"
 			rewards: [{
 				id: "27444A43FF4031CC"
@@ -2153,7 +2166,7 @@
 				item: "gtceu:ball_casting_mold"
 				type: "item"
 			}]
-			x: 3.0d
+			x: 7.5d
 			y: 1.5d
 		}
 		{
@@ -2170,7 +2183,8 @@
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
-			shape: "rsquare"
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [
 				{
 					count: 24L
@@ -2210,7 +2224,7 @@
 				}
 			]
 			title: "{questbook.ulv_progression.19BE1E343EDEBCCE.title}"
-			x: 6.0d
+			x: 9.0d
 			y: 0.0d
 		}
 		{
@@ -2219,6 +2233,7 @@
 				"07E6A4DFE7CF2741"
 			]
 			description: ["{questbook.ulv_progression.6FF7F43BA53D815F.description.0}"]
+			hide_dependency_lines: true
 			id: "6FF7F43BA53D815F"
 			rewards: [{
 				id: "24F8F49B0CCD68FA"
@@ -2230,7 +2245,7 @@
 				item: "create:mechanical_crafter"
 				type: "item"
 			}]
-			x: 4.5d
+			x: 1.5d
 			y: -4.5d
 		}
 		{
@@ -2244,8 +2259,8 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.4A8ECF330BF2B0D6.title}"
-			x: 4.5d
-			y: -3.0d
+			x: 1.5d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -2287,7 +2302,7 @@
 			]
 			title: "{questbook.ulv_progression.4756E6F177018A0A.title}"
 			x: 9.0d
-			y: 4.5d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -2325,8 +2340,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.0C480D8F6C125F7B.title}"
-			x: 6.0d
-			y: 3.0d
+			x: 4.5d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -2364,7 +2379,7 @@
 			]
 			title: "{questbook.ulv_progression.46B28A84A33A3134.title}"
 			x: 6.0d
-			y: 1.5d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -2388,8 +2403,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.698A310DFBB5FDD5.title}"
-			x: 7.5d
-			y: 3.0d
+			x: 4.5d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -2422,8 +2437,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.0FC6A36F44CD4CDF.title}"
-			x: 7.5d
-			y: 1.5d
+			x: 6.0d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -2443,48 +2458,36 @@
 			}]
 			tasks: [
 				{
-					count: 32L
+					count: 48L
 					id: "61A521A07FE54507"
-					item: {
-						Count: 32
-						id: "minecraft:redstone"
-					}
+					item: "minecraft:redstone"
 					optional_task: true
 					type: "item"
 				}
 				{
-					count: 8L
+					count: 12L
 					id: "211CD4CC9B391BB9"
-					item: {
-						Count: 8
-						id: "gtceu:red_alloy_ingot"
-					}
+					item: "gtceu:red_alloy_ingot"
 					optional_task: true
 					type: "item"
 				}
 				{
-					count: 8L
+					count: 12L
 					id: "00E6A948729541E5"
-					item: {
-						Count: 8
-						id: "gtceu:red_alloy_plate"
-					}
+					item: "gtceu:red_alloy_plate"
 					optional_task: true
 					type: "item"
 				}
 				{
-					count: 8L
+					count: 12L
 					id: "1A545FE719602A0E"
-					item: {
-						Count: 8
-						id: "gtceu:red_alloy_single_wire"
-					}
+					item: "gtceu:red_alloy_single_wire"
 					type: "item"
 				}
 			]
 			title: "{questbook.ulv_progression.1D755F00A35AE21A.title}"
-			x: 9.0d
-			y: 3.0d
+			x: 4.5d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -2498,18 +2501,16 @@
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
+			shape: "rsquare"
 			tasks: [{
-				count: 8L
+				count: 12L
 				id: "273150D46459A3E7"
-				item: {
-					Count: 8
-					id: "gtceu:red_alloy_single_cable"
-				}
+				item: "gtceu:red_alloy_single_cable"
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.16F67FCD264FA2B3.title}"
-			x: 9.0d
-			y: 1.5d
+			x: 6.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["184D3EC140F6C994"]
@@ -2535,8 +2536,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.1768D364F6D7365D.title}"
-			x: 10.5d
-			y: 3.0d
+			x: 7.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["18245763D6969D1B"]
@@ -2568,8 +2569,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.1B04B9361494249A.title}"
-			x: 10.5d
-			y: 6.0d
+			x: 9.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["1B04B9361494249A"]
@@ -2600,8 +2601,8 @@
 				}
 			]
 			title: "{questbook.ulv_progression.184D3EC140F6C994.title}"
-			x: 10.5d
-			y: 4.5d
+			x: 7.5d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -2616,6 +2617,8 @@
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
+			shape: "rsquare"
+			subtitle: "{questbook.ulv_progression.057B5A5439C75F59.subtitle}"
 			tasks: [
 				{
 					count: 4L
@@ -2665,15 +2668,16 @@
 				}
 			]
 			title: "{questbook.ulv_progression.057B5A5439C75F59.title}"
-			x: 10.5d
-			y: 1.5d
+			x: 7.5d
+			y: -3.0d
 		}
 		{
 			dependencies: [
-				"2E9D558253E8F439"
 				"28DA90F2E77A8FFD"
+				"2E9D558253E8F439"
 			]
 			description: ["{questbook.ulv_progression.666D20DE2C02B197.description.0}"]
+			hide_dependency_lines: true
 			icon: "astrogreg:kinetic_steam_engine"
 			id: "666D20DE2C02B197"
 			rewards: [{
@@ -2681,6 +2685,7 @@
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
+			shape: "square"
 			tasks: [
 				{
 					id: "35E5254CF9EB74F5"
@@ -2698,8 +2703,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 0.0d
+			x: -1.5d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -2721,15 +2726,15 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.21C32D54F27DC1FB.title}"
-			x: 6.0d
-			y: -3.0d
+			x: 10.5d
+			y: -4.5d
 		}
 		{
 			dependencies: [
 				"4756E6F177018A0A"
 				"21C32D54F27DC1FB"
 			]
-			hide_dependency_lines: true
+			description: ["{questbook.ulv_progression.620E85A2F076D052.description.0}"]
 			icon: "gtceu:resin_printed_circuit_board"
 			id: "620E85A2F076D052"
 			rewards: [{
@@ -2737,6 +2742,7 @@
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
+			shape: "rsquare"
 			tasks: [
 				{
 					count: 8L
@@ -2776,12 +2782,18 @@
 				}
 			]
 			title: "{questbook.ulv_progression.620E85A2F076D052.title}"
-			x: 6.0d
-			y: -1.5d
+			x: 10.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["17E3E741378ACC30"]
+			description: ["{questbook.ulv_progression.5AB618B1B92CA2BA.description.0}"]
 			id: "5AB618B1B92CA2BA"
+			rewards: [{
+				id: "0B861164F021E30D"
+				type: "xp"
+				xp: 5
+			}]
 			tasks: [{
 				count: 4L
 				id: "56C02159AB5E4316"
@@ -2793,7 +2805,7 @@
 			}]
 			title: "{questbook.ulv_progression.5AB618B1B92CA2BA.title}"
 			x: 7.5d
-			y: -3.0d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -2804,6 +2816,9 @@
 				"5AB618B1B92CA2BA"
 			]
 			description: ["{questbook.ulv_progression.2B9939BD2536F934.description.0}"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon_scale: 1.2d
 			id: "2B9939BD2536F934"
 			rewards: [{
 				count: 3
@@ -2811,7 +2826,7 @@
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
-			shape: "hexagon"
+			shape: "octagon"
 			size: 2.0d
 			tasks: [{
 				count: 4L
@@ -2823,8 +2838,8 @@
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.2B9939BD2536F934.title}"
-			x: 8.25d
-			y: -0.75d
+			x: 11.0d
+			y: 0.0d
 		}
 	]
 	title: "{questbook.ulv_progression.title}"

@@ -1,0 +1,10 @@
+{
+	id: "794F87DEB2271307"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{ count: 64, item: "gtceu:light_concrete" }
+		{ count: 64, item: "gtceu:dark_concrete" }
+	]
+	title: "conk crete"
+}

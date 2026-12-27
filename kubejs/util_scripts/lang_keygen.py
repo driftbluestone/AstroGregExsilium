@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-
+# This file accepts command-line arguments as the input language.
 # Requires ftb_snbt_lib
-# pip install ftb-snbt-lib
+# >> pip install ftb-snbt-lib <<
 
 import json
 import re
 import os
 import sys
+import time
 import ftb_snbt_lib as snbt
 from pathlib import Path
 
@@ -97,6 +98,7 @@ def load(chapter_name: str) -> tuple[str, snbt.Compound]:
     return output, nbt
 
 if __name__ == "__main__":
+    start = time.time()
     chapters: list[str] = [f for f in os.listdir(QUESTS) if f.endswith(".snbt")]
     final: dict[str, str] = {}
 
@@ -115,7 +117,7 @@ if __name__ == "__main__":
 
     # chapters
     for chapter in chapters:
-        print(chapter)
+        print(f"Processing: {chapter}")
         keys, nbt = load(chapter[:-5])
         final.update(keys)
         with open(QUESTS / chapter, "w", encoding="utf-8") as file:
@@ -123,4 +125,6 @@ if __name__ == "__main__":
     with open(LANG_PATH / f"{language}.json", "w", encoding="utf-8") as file:
         json.dump(final, file, indent=4)
     print("done")
+    end = time.time()
+    print(f"took {end - start} seconds")
     
