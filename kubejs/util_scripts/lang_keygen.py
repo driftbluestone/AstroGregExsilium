@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# This file accepts command-line arguments as the input language.
-# Requires ftb_snbt_lib
+# This file accepts command-line arguments as the input lang.
+# Requires ftb_snbt_lib:
 # >> pip install ftb-snbt-lib <<
 
 import json
@@ -11,19 +11,51 @@ import time
 import ftb_snbt_lib as snbt
 from pathlib import Path
 
-if len(sys.argv) == 1:
-    language = input("Language:\n>> ")
-else:
-    language = sys.argv[1]
-
 DIR: Path = Path(__file__).resolve().parent.parent.parent
 QUESTS: Path = DIR / "config/ftbquests/quests/chapters"
 LANG_PATH: Path = DIR / "kubejs/assets/questbook/lang"
 
-with open(LANG_PATH / f"{language}.json", "r", encoding="utf-8") as file:
-    lang: dict[str, str] = json.loads(file.read())
+def main(language: str = None):
+    if language is None:
+        pass
+    elif len(sys.argv) == 1:
+        language = input("Language:\n>> ")
+    else:
+        language = sys.argv[1]
+    with open(LANG_PATH / f"{language}.json", "r", encoding="utf-8") as file:
+        lang: dict[str, str] = json.loads(file.read())
 
-def load(chapter_name: str) -> tuple[str, snbt.Compound]:
+    start = time.time()
+    chapters: list[str] = [f for f in os.listdir(QUESTS) if f.endswith(".snbt")]
+    final: dict[str, str] = {}
+
+    # chapter groups
+    with open(QUESTS / "../chapter_groups.snbt", "r", encoding="utf-8") as file:
+        nbt: snbt.Compound = snbt.load(file)
+    for group in nbt["chapter_groups"]:
+        group_title: snbt.String = group["title"]
+        if group_title.startswith("{") and group_title.endswith("}"):
+            group_title = lang[group_title[1:-1]]
+        group_key = "questbook.group." + re.sub(r'[^a-zA-Z0-9_]', '', group_title.lower().replace(" ", "_")) + ".title"
+        group["title"] = snbt.String("{" + group_key + "}")
+        final[group_key] = group_title
+    with open(QUESTS / "../chapter_groups.snbt", "w", encoding="utf-8") as file:
+        snbt.dump(nbt, file)
+
+    # chapters
+    for chapter in chapters:
+        print(f"Processing: {chapter}")
+        keys, nbt = load(lang, chapter[:-5])
+        final.update(keys)
+        with open(QUESTS / chapter, "w", encoding="utf-8") as file:
+            snbt.dump(nbt, file)
+    with open(LANG_PATH / f"{language}.json", "w", encoding="utf-8") as file:
+        json.dump(final, file, indent=4)
+    print("done")
+    end = time.time()
+    print(f"took {end - start} seconds")
+
+def load(lang: dict, chapter_name: str) -> tuple[str, snbt.Compound]:
     key_start: str = "questbook." + chapter_name + "."
 
     titles: dict[str, str] = {}
@@ -98,33 +130,4 @@ def load(chapter_name: str) -> tuple[str, snbt.Compound]:
     return output, nbt
 
 if __name__ == "__main__":
-    start = time.time()
-    chapters: list[str] = [f for f in os.listdir(QUESTS) if f.endswith(".snbt")]
-    final: dict[str, str] = {}
-
-    # chapter groups
-    with open(QUESTS / "../chapter_groups.snbt", "r", encoding="utf-8") as file:
-        nbt: snbt.Compound = snbt.load(file)
-    for group in nbt["chapter_groups"]:
-        group_title: snbt.String = group["title"]
-        if group_title.startswith("{") and group_title.endswith("}"):
-            group_title = lang[group_title[1:-1]]
-        group_key = "questbook.group." + re.sub(r'[^a-zA-Z0-9_]', '', group_title.lower().replace(" ", "_")) + ".title"
-        group["title"] = snbt.String("{" + group_key + "}")
-        final[group_key] = group_title
-    with open(QUESTS / "../chapter_groups.snbt", "w", encoding="utf-8") as file:
-        snbt.dump(nbt, file)
-
-    # chapters
-    for chapter in chapters:
-        print(f"Processing: {chapter}")
-        keys, nbt = load(chapter[:-5])
-        final.update(keys)
-        with open(QUESTS / chapter, "w", encoding="utf-8") as file:
-            snbt.dump(nbt, file)
-    with open(LANG_PATH / f"{language}.json", "w", encoding="utf-8") as file:
-        json.dump(final, file, indent=4)
-    print("done")
-    end = time.time()
-    print(f"took {end - start} seconds")
-    
+    main()
