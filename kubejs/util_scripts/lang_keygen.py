@@ -16,7 +16,7 @@ QUESTS: Path = DIR / "config/ftbquests/quests/chapters"
 LANG_PATH: Path = DIR / "kubejs/assets/questbook/lang"
 
 def main(language: str = None):
-    if language is None:
+    if language is not None:
         pass
     elif len(sys.argv) == 1:
         language = input("Language:\n>> ")

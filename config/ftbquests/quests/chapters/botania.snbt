@@ -9,6 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["67C991A63D5D5105"]
 			id: "0B5D9763389CAE2D"
 			shape: "hexagon"
 			size: 2.0d
@@ -228,6 +229,7 @@
 		}
 		{
 			dependencies: ["6AC6269BDF21385D"]
+			description: [""]
 			id: "61B30E9605AFB72A"
 			optional: true
 			tasks: [{
@@ -242,6 +244,7 @@
 				}
 				type: "item"
 			}]
+			title: "{questbook.botania.61B30E9605AFB72A.title}"
 			x: -1.5d
 			y: 6.25d
 		}
